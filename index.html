@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simpul — Kelola Jejaring Kolaborasi &amp; Kenalan Bermakna</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,500;1,600&family=Inter:wght@400;500;600&family=Montserrat:wght@500;600;700&display=swap">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="simpulLogo.png">
+</head>
+<body class="landingBody">
+    <header class="frameNav">
+        <a href="index.html" class="frameLogo" aria-label="Beranda Simpul">
+            <img src="simpulLogo.png" class="logoImage" alt="Logo Simpul" width="28" height="28">
+        </a>
+
+        <nav class="navPill" aria-label="Navigasi utama">
+            <button type="button" class="pillButton" data-target="masalahSection">Masalah</button>
+            <button type="button" class="pillButton" data-target="pilihSection">Cari Bidang</button>
+            <button type="button" class="pillBrand" data-target="heroSection">Simpul</button>
+            <button type="button" class="pillButton" data-target="wawasanSection">Wawasan</button>
+            <button type="button" class="pillButton" data-target="fiturSection">Isinya</button>
+        </nav>
+
+        <a href="app.html" class="frameButton">Buka Simpul</a>
+        <button type="button" class="menuButton" aria-label="Buka menu navigasi" aria-expanded="false">☰</button>
+    </header>
+
+    <div class="mobileMenu" aria-label="Menu navigasi seluler">
+        <button type="button" class="pillButton" data-target="masalahSection">Masalah</button>
+        <button type="button" class="pillButton" data-target="pilihSection">Cari Bidang</button>
+        <button type="button" class="pillButton" data-target="wawasanSection">Wawasan</button>
+        <button type="button" class="pillButton" data-target="fiturSection">Isinya</button>
+        <a href="app.html" class="frameButton">Buka Simpul</a>
+    </div>
+
+    <main>
+        <section class="heroSection" id="heroSection">
+            <div class="heroFrame">
+                <div class="fallDiv" aria-hidden="true"></div>
+                <div class="fallShade" aria-hidden="true"></div>
+
+                <div class="heroBottom">
+                    <div class="heroText">
+                        <p class="heroKicker">Jejaring kolaborasi untuk hari esok yang lebih baik</p>
+                        <h1 class="heroTitle">Ingat siapa saja<br><span class="stabiloText">yang kamu kenal.</span></h1>
+                        <p class="heroSub">Catat keahlian, perantara, dan riwayat obrolan rekan komunitas, pelajar, maupun UMKM lokal langsung di browsermu.</p>
+                        <div class="heroButtonDiv">
+                            <a href="app.html" class="softButton">Mulai mencatat</a>
+                            <a href="app.html" class="circleButton" aria-label="Buka aplikasi Simpul">→</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="masalahSection" id="masalahSection">
+            <div class="masalahContent revealItem">
+                <h2 class="sectionTitle">Susah ingat semua kenalan.</h2>
+                <p class="masalahText">Penggerak komunitas, pelajar organisasi, dan pelaku UMKM lokal bisa bertemu ratusan orang hebat. Tapi waktu butuh rekan untuk program lingkungan atau pemasok lokal, yang teringat biasanya cuma dua atau tiga nama.</p>
+                <p class="masalahText">Kontak di HP cuma berisi nama dan nomor. Siapa yang dulu mengenalkan sudah lupa. Kalau sudah lama tidak kabar-kabaran, jadi canggung untuk memulai kolaborasi lagi.</p>
+            </div>
+
+            <div class="masalahPhone revealItem" aria-label="Contoh buku kontak ponsel yang membingungkan">
+                <div class="phoneHead">
+                    <span class="phoneTitle">Kontak</span>
+                    <span class="phoneTotal">487 kontak</span>
+                </div>
+                <div class="phoneRow">
+                    <span class="phoneLetter">B</span>
+                    <div class="phoneInfo">
+                        <span class="phoneName">Budi bank sampah</span>
+                        <span class="phoneNumber">0812 7781 2290</span>
+                    </div>
+                </div>
+                <div class="phoneRow">
+                    <span class="phoneLetter">B</span>
+                    <div class="phoneInfo">
+                        <span class="phoneName">Budi (tmn Dimas?)</span>
+                        <span class="phoneNumber">0813 1102 5567</span>
+                        <span class="phoneNote">yang mana ya</span>
+                    </div>
+                </div>
+                <div class="phoneRow">
+                    <span class="phoneLetter">H</span>
+                    <div class="phoneInfo">
+                        <span class="phoneName">Hendra</span>
+                        <span class="phoneNumber">0811 9034 7712</span>
+                    </div>
+                </div>
+                <div class="phoneRow">
+                    <span class="phoneLetter">I</span>
+                    <div class="phoneInfo">
+                        <span class="phoneName">Ibu Rina kader gizi</span>
+                        <span class="phoneNumber">0857 2290 1134</span>
+                    </div>
+                </div>
+                <div class="phoneRow">
+                    <span class="phoneLetter">P</span>
+                    <div class="phoneInfo">
+                        <span class="phoneName">Pak Andre kemasan daur ulang</span>
+                        <span class="phoneNumber">0821 4456 0098</span>
+                    </div>
+                </div>
+                <div class="phoneRow">
+                    <span class="phoneLetter">S</span>
+                    <div class="phoneInfo">
+                        <span class="phoneName">Sari katering lokal</span>
+                        <span class="phoneNumber">0819 3380 6621</span>
+                        <span class="phoneNote">terakhir chat 2023</span>
+                    </div>
+                </div>
+                <div class="phoneRow">
+                    <span class="phoneLetter">Y</span>
+                    <div class="phoneInfo">
+                        <span class="phoneName">Yuni</span>
+                        <span class="phoneNumber">0878 1209 4453</span>
+                        <span class="phoneNote">kenal dmn?</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="pilihSection" id="pilihSection">
+            <div class="pilihTop">
+                <div class="pilihInfo">
+                    <h2 class="pilihName">Lingkungan</h2>
+                    <div class="pilihCount">3 orang di jaringanmu</div>
+                </div>
+
+                <div class="pilihCenter">
+                    <div class="avatarDiv"></div>
+                </div>
+
+                <div class="pilihAction">
+                    <p class="pilihText"></p>
+                    <a href="app.html" class="sparkCircle" aria-label="Buka aplikasi untuk melihat jaringan">→</a>
+                </div>
+            </div>
+
+            <div class="arcDiv">
+                <div class="arcLine outerLine"></div>
+                <div class="arcLine innerLine"></div>
+                <div class="arcDot"></div>
+                <div class="arcTagDiv"></div>
+                <div class="globeCont" aria-hidden="true">
+                    <svg class="globeImage" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <radialGradient id="globeGrad" cx="35%" cy="30%" r="70%">
+                                <stop offset="0%" stop-color="#3f63d1"/>
+                                <stop offset="55%" stop-color="#25429e"/>
+                                <stop offset="100%" stop-color="#142357"/>
+                            </radialGradient>
+                        </defs>
+                        <circle cx="200" cy="200" r="198" fill="url(#globeGrad)"/>
+                        <g stroke="rgba(245, 240, 225, 0.25)" stroke-width="1.2" fill="none">
+                            <ellipse cx="200" cy="200" rx="198" ry="60"/>
+                            <ellipse cx="200" cy="200" rx="198" ry="125"/>
+                            <ellipse cx="200" cy="200" rx="68" ry="198"/>
+                            <ellipse cx="200" cy="200" rx="138" ry="198"/>
+                            <line x1="2" y1="200" x2="398" y2="200"/>
+                            <line x1="200" y1="2" x2="200" y2="398"/>
+                        </g>
+                        <g stroke="#f6d743" stroke-width="1.8" stroke-dasharray="4 4" opacity="0.85" fill="none">
+                            <path d="M 110 140 Q 170 95 235 125"/>
+                            <path d="M 235 125 Q 290 165 265 245"/>
+                            <path d="M 110 140 Q 140 220 205 260"/>
+                            <path d="M 205 260 Q 250 270 265 245"/>
+                            <path d="M 135 280 Q 175 230 235 125"/>
+                        </g>
+                        <g fill="#f5f0e1">
+                            <circle cx="110" cy="140" r="6"/>
+                            <circle cx="235" cy="125" r="7" fill="#f6d743"/>
+                            <circle cx="265" cy="245" r="5"/>
+                            <circle cx="205" cy="260" r="6" fill="#d9412b"/>
+                            <circle cx="135" cy="280" r="5"/>
+                            <circle cx="295" cy="160" r="4"/>
+                        </g>
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <section class="wawasanSection" id="wawasanSection">
+            <div class="wawasanHead revealItem">
+                <p class="wawasanLabel">Literasi Jejaring &amp; Privasi Digital</p>
+                <h2 class="sectionTitle">Mengapa relasi bermakna sering terputus?</h2>
+            </div>
+
+            <div class="wawasanGrid">
+                <article class="wawasanCard revealItem">
+                    <div class="wawasanStat">~150</div>
+                    <h3 class="wawasanTitle">Batas Ingatan Alami (Angka Dunbar)</h3>
+                    <p class="wawasanText">Riset antropologi Robin Dunbar menunjukkan otak manusia hanya sanggup merawat sekitar 150 relasi aktif secara alami. Begitu daftar kontak di ponsel melewati angka itu, konteks obrolan dan keahlian kenalan cepat terlupa tanpa sistem pencatatan yang rapi.</p>
+                </article>
+
+                <article class="wawasanCard revealItem">
+                    <div class="wawasanStat">2×</div>
+                    <h3 class="wawasanTitle">Kekuatan Ikatan Lemah (Weak Ties)</h3>
+                    <p class="wawasanText">Sosiolog Mark Granovetter membuktikan bahwa peluang belajar, beasiswa, dan kolaborasi usaha justru paling sering hadir dari kenalan lintas lingkaran melalui perantara. Mencatat siapa mengenalkan siapa menjaga jembatan kolaborasi itu tetap hidup.</p>
+                </article>
+
+                <article class="wawasanCard revealItem">
+                    <div class="wawasanStat">100%</div>
+                    <h3 class="wawasanTitle">Etika Privasi Lokal (Local-First)</h3>
+                    <p class="wawasanText">Nomor telepon dan riwayat obrolan adalah data pribadi milik kenalanmu. Simpul tidak mengunggah kontak ke server pihak ketiga—semua data tersimpan lokal di browser dengan cadangan berkas JSON yang sepenuhnya berada di kendalimu.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="fiturSection" id="fiturSection">
+            <h2 class="sectionTitle revealItem">Seperti ini tampilannya.</h2>
+            <img src="appList.jpg" class="shotWide revealItem" alt="Tampilan daftar kenalan dan ringkasan statistik di aplikasi Simpul" width="1280" height="720" loading="lazy">
+
+            <div class="fiturRow">
+                <img src="appDetail.jpg" class="shotTall revealItem" alt="Tampilan panel detail kenalan, catatan perantara, dan jurnal obrolan di Simpul" width="480" height="860" loading="lazy">
+
+                <div class="fiturList revealItem">
+                    <h3 class="fiturTitle">Tag bidang buatan sendiri</h3>
+                    <p class="fiturText">Kelompokkan kenalan sesuai bidang kolaborasi yang kamu geluti, misalnya lingkungan, edukasi, atau UMKM lokal. Satu orang bisa memiliki lebih dari satu tag.</p>
+
+                    <h3 class="fiturTitle">Peta Simpul &amp; jejak perantara</h3>
+                    <p class="fiturText">Tandai status kolaborasi (kenalan baru, sedang diskusi, atau rekan kolaborasi), catat siapa yang mengenalkan, dan lihat seluruh jejaringnya dalam tampilan Peta Simpul interaktif.</p>
+
+                    <h3 class="fiturTitle">Jurnal obrolan per orang</h3>
+                    <p class="fiturText">Tulis ringkasan pertemuan atau ide kerja sama beserta tanggalnya. Sebelum menyapa kembali, baca catatan terakhir agar obrolan tetap hangat dan nyambung.</p>
+
+                    <h3 class="fiturTitle">Pengingat sapaan adaptif</h3>
+                    <p class="fiturText">Batas pengingat menyesuaikan tingkat kedekatan: 14 hari untuk rekan dekat, 30 hari untuk kenal baik, dan 60 hari untuk kenalan baru—sehingga tidak ada relasi penting yang terlupa.</p>
+
+                    <p class="fiturNote"><span class="stabiloText">Cara pakainya: catat setiap habis berkenalan di kegiatan atau komunitas, lalu cari tagnya saat butuh rekan kolaborasi.</span></p>
+                </div>
+            </div>
+        </section>
+
+        <section class="ctaSection">
+            <div class="ctaBox revealItem">
+                <h2 class="ctaTitle">Mulai dari lima orang yang paling sering kamu ajak kolaborasi.</h2>
+                <p class="ctaText">Data disimpan di browser kamu tanpa perlu daftar akun, lengkap dengan ekspor dan impor cadangan file JSON.</p>
+                <a href="app.html" class="mainButton">Buka Simpul <span class="buttonArrow">→</span></a>
+            </div>
+            <img src="appMobile.jpg" class="shotPhone revealItem" alt="Tampilan responsif aplikasi Simpul di layar ponsel" width="360" height="720" loading="lazy">
+        </section>
+    </main>
+
+    <footer class="footerDiv">
+        <div class="logoDiv">
+            <img src="simpulLogo.png" class="logoImage" alt="Logo Simpul" width="34" height="34">
+            <div class="logoTitle">Simpul</div>
+        </div>
+        <p class="footerText">Inovasi pengelolaan modal sosial lokal. Seluruh data tersimpan pribadi di browser.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

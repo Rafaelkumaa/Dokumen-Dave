@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simpul — Aplikasi Jejaring Kolaborasi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,600&family=Inter:wght@400;500;600&family=Montserrat:wght@500;600;700&display=swap">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="simpulLogo.png">
+</head>
+<body class="appBody">
+    <header class="headerDiv appHeader">
+        <a href="index.html" class="logoDiv" aria-label="Kembali ke beranda Simpul">
+            <img src="simpulLogo.png" class="logoImage" alt="Logo Simpul" width="34" height="34">
+            <div class="logoTitle">Simpul</div>
+        </a>
+
+        <div class="searchDiv">
+            <span class="searchIcon" aria-hidden="true">⌕</span>
+            <input type="text" class="searchInput" placeholder="Cari bidang, nama, kota, atau catatan..." aria-label="Cari kenalan">
+            <button type="button" class="clearSearchButton" aria-label="Hapus pencarian">✕</button>
+        </div>
+
+        <div class="appButtonDiv">
+            <button type="button" class="mainButton smallButton openContactButton">+ Kontak</button>
+        </div>
+    </header>
+
+    <main class="appLayout">
+        <p class="storageNotice" role="status" aria-live="polite"></p>
+
+        <section class="viewPanel activeView" data-view="kenalan">
+            <div class="mainTopDiv">
+                <div class="mainTopText">
+                    <p class="dateText"></p>
+                    <h1 class="mainTitle">Siapa yang bisa kamu hubungi hari ini?</h1>
+                    <p class="resultInfo"></p>
+                    <div class="activeFilterDiv"></div>
+                </div>
+                <div class="suggestCard"></div>
+            </div>
+
+            <div class="statDiv">
+                <div class="statBox">
+                    <div class="statNumber totalStat">0</div>
+                    <div class="statText">Total kenalan</div>
+                </div>
+                <div class="statBox">
+                    <div class="statNumber aktifStat">0</div>
+                    <div class="statText">Baru &amp; diskusi</div>
+                </div>
+                <div class="statBox">
+                    <div class="statNumber mitraStat">0</div>
+                    <div class="statText">Rekan kolaborasi</div>
+                </div>
+                <button type="button" class="statBox sparkStat">
+                    <span class="statNumber sapaStat">0</span>
+                    <span class="statText">Perlu disapa →</span>
+                </button>
+            </div>
+
+            <div class="toolbarRow">
+                <div class="statusTabDiv" role="tablist" aria-label="Filter status kolaborasi">
+                    <button type="button" class="statusTab activeStatus" data-status="">Semua</button>
+                    <button type="button" class="statusTab" data-status="baru">Kenalan baru</button>
+                    <button type="button" class="statusTab" data-status="diskusi">Sedang diskusi</button>
+                    <button type="button" class="statusTab" data-status="mitra">Rekan kolaborasi</button>
+                </div>
+
+                <div class="modeSwitchDiv" role="group" aria-label="Mode tampilan kenalan">
+                    <button type="button" class="modeButton activeMode" data-mode="list">Daftar</button>
+                    <button type="button" class="modeButton" data-mode="graph">Peta Simpul</button>
+                </div>
+            </div>
+
+            <div class="listContainer">
+                <div class="listHead">
+                    <span>Nama</span>
+                    <span>Tag bidang</span>
+                    <span>Status</span>
+                    <span>Terakhir disapa</span>
+                </div>
+                <div class="listDiv"></div>
+            </div>
+
+            <div class="graphContainer" hidden>
+                <div class="graphHeader">
+                    <p class="graphHint">Klik salah satu simpul untuk membuka detail kontak. Garis panah menunjukkan siapa yang mengenalkan, dan ukuran lingkaran menunjukkan peran sebagai penghubung.</p>
+                    <div class="graphLegend">
+                        <span class="legendItem"><span class="legendDot legendSafe"></span>Terjaga</span>
+                        <span class="legendItem"><span class="legendDot legendWarn"></span>Segera sapa</span>
+                        <span class="legendItem"><span class="legendDot legendDue"></span>Perlu disapa</span>
+                    </div>
+                </div>
+                <div class="graphCanvasWrap">
+                    <svg class="simpulGraph" viewBox="0 0 880 480" role="img" aria-label="Peta visual jejaring perantara Simpul"></svg>
+                </div>
+            </div>
+        </section>
+
+        <section class="viewPanel tagView" data-view="tag">
+            <h1 class="mainTitle">Mau cari rekan di bidang apa?</h1>
+            <p class="resultInfo">Pilih satu tag bidang kolaborasi, daftar kenalan dan Peta Simpul akan langsung tersaring.</p>
+            <div class="tagFilterDiv"></div>
+            <button type="button" class="lineButton smallButton openTagButton">Kelola tag</button>
+        </section>
+
+        <section class="viewPanel sapaView" data-view="sapa">
+            <h1 class="mainTitle">Sudah lama tidak ngobrol.</h1>
+            <p class="resultInfo">Batas pengingat menyesuaikan tingkat kedekatan: 14 hari (Dekat), 30 hari (Kenal baik), dan 60 hari (Baru kenal). Klik nama untuk membuka catatannya.</p>
+
+            <details class="tipsBox">
+                <summary class="tipsSummary">Panduan etika menyapa ulang tanpa canggung</summary>
+                <ul class="tipsList">
+                    <li><strong>Buka dengan konteks:</strong> Baca catatan jurnal terakhir agar sapaanmu langsung merujuk pada obrolan atau kegiatan sebelumnya.</li>
+                    <li><strong>Beri kabar atau manfaat dulu:</strong> Bagikan informasi kegiatan, apresiasi, atau perkembangan proyek sebelum meminta bantuan.</li>
+                    <li><strong>Hormati waktu dan privasi:</strong> Gunakan pesan singkat yang sopan dan tidak memaksa balasan segera.</li>
+                </ul>
+            </details>
+
+            <div class="reminderDiv"></div>
+        </section>
+
+        <section class="viewPanel dataView" data-view="data">
+            <h1 class="mainTitle">Cadangan data lokal</h1>
+            <p class="resultInfo">Semua data tersimpan di browser ini demi privasi kenalanmu. Ekspor berkala ke file JSON supaya aman jika cache browser dibersihkan atau ingin dipindahkan ke perangkat lain.</p>
+            <p class="storageInfo"></p>
+            <div class="dataButtonDiv">
+                <button type="button" class="mainButton smallButton exportButton">Ekspor ke file (.json)</button>
+                <button type="button" class="lineButton smallButton importButton">Impor dari file (.json)</button>
+                <button type="button" class="lineButton smallButton resetDemoButton">Kembalikan data contoh</button>
+            </div>
+            <input type="file" class="importInput" accept=".json,application/json">
+        </section>
+    </main>
+
+    <div class="dialFade" aria-hidden="true"></div>
+    <nav class="dialNav" aria-label="Navigasi tampilan aplikasi">
+        <span class="dialPointer" aria-hidden="true"></span>
+        <div class="dialWheel">
+            <button type="button" class="dialItem" data-view="kenalan"><span class="dialText">Kenalan</span></button>
+            <button type="button" class="dialItem" data-view="tag"><span class="dialText">Tag</span></button>
+            <button type="button" class="dialItem" data-view="sapa"><span class="dialText">Sapa</span></button>
+            <button type="button" class="dialItem" data-view="data"><span class="dialText">Data</span></button>
+        </div>
+        <div class="dialControls">
+            <button type="button" class="dialStepButton prevDialButton" aria-label="Menu sebelumnya">‹</button>
+            <div class="dialCenter"></div>
+            <button type="button" class="dialStepButton nextDialButton" aria-label="Menu berikutnya">›</button>
+        </div>
+    </nav>
+
+    <div class="detailBackground" role="dialog" aria-modal="true" aria-label="Detail kenalan">
+        <div class="detailPanel">
+            <button type="button" class="closeButton closeDetailButton" aria-label="Tutup panel detail">✕</button>
+            <div class="detailContent"></div>
+        </div>
+    </div>
+
+    <div class="modalBackground contactModal" role="dialog" aria-modal="true" aria-labelledby="contactModalTitle">
+        <form class="modalBox contactForm" novalidate>
+            <button type="button" class="closeButton closeModalButton" aria-label="Tutup jendela kontak">✕</button>
+            <h2 class="modalTitle" id="contactModalTitle">Tambah kontak</h2>
+
+            <div class="formRow">
+                <label class="formField">
+                    <span class="formLabel">Nama</span>
+                    <input type="text" class="formInput nameInput" placeholder="Nama lengkap" required>
+                </label>
+                <label class="formField">
+                    <span class="formLabel">Peran / Pekerjaan</span>
+                    <input type="text" class="formInput jobInput" placeholder="Contoh: Pengelola bank sampah">
+                </label>
+            </div>
+
+            <div class="formRow">
+                <label class="formField">
+                    <span class="formLabel">Kota</span>
+                    <input type="text" class="formInput cityInput" placeholder="Contoh: Surabaya">
+                </label>
+                <label class="formField">
+                    <span class="formLabel">Nomor HP</span>
+                    <input type="tel" class="formInput phoneInput" placeholder="08xx">
+                </label>
+            </div>
+
+            <label class="formField">
+                <span class="formLabel">Link foto (opsional)</span>
+                <input type="url" class="formInput photoInput" placeholder="https://...">
+            </label>
+
+            <div class="formRow">
+                <label class="formField">
+                    <span class="formLabel">Dikenalkan oleh</span>
+                    <select class="formInput viaInput"></select>
+                </label>
+                <label class="formField">
+                    <span class="formLabel">Status kolaborasi</span>
+                    <select class="formInput statusInput">
+                        <option value="baru">Kenalan baru</option>
+                        <option value="diskusi">Sedang diskusi</option>
+                        <option value="mitra">Rekan kolaborasi</option>
+                    </select>
+                </label>
+                <label class="formField">
+                    <span class="formLabel">Kedekatan</span>
+                    <select class="formInput closeInput">
+                        <option value="1">Baru kenal (60 hari)</option>
+                        <option value="2">Kenal baik (30 hari)</option>
+                        <option value="3">Dekat (14 hari)</option>
+                    </select>
+                </label>
+            </div>
+
+            <div class="formField">
+                <span class="formLabel">Tag bidang</span>
+                <div class="tagChoiceDiv"></div>
+                <div class="newTagRow">
+                    <input type="text" class="formInput newTagInput" placeholder="Buat tag baru lalu tekan Enter">
+                    <button type="button" class="lineButton smallButton newTagButton">Tambah</button>
+                </div>
+            </div>
+
+            <label class="formField">
+                <span class="formLabel">Catatan</span>
+                <textarea class="formInput noteInput" rows="4" placeholder="Misalnya keahlian, kegiatan komunitas, atau hal yang perlu diingat"></textarea>
+            </label>
+
+            <p class="formWarning" role="alert"></p>
+            <button type="submit" class="mainButton saveContactButton">Simpan kontak</button>
+        </form>
+    </div>
+
+    <div class="modalBackground tagModal" role="dialog" aria-modal="true" aria-labelledby="tagModalTitle">
+        <form class="modalBox smallModal tagForm" novalidate>
+            <button type="button" class="closeButton closeModalButton" aria-label="Tutup jendela tag">✕</button>
+            <h2 class="modalTitle" id="tagModalTitle">Kelola tag</h2>
+
+            <div class="tagManageDiv"></div>
+
+            <div class="formField">
+                <span class="formLabel">Tag baru</span>
+                <input type="text" class="formInput tagNameInput" placeholder="Contoh: literasi digital">
+            </div>
+            <div class="formField">
+                <span class="formLabel">Warna</span>
+                <div class="colorChoiceDiv"></div>
+            </div>
+
+            <p class="formWarning tagWarning" role="alert"></p>
+            <button type="submit" class="mainButton saveTagButton">Tambah tag</button>
+        </form>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
